@@ -17,7 +17,7 @@
     "@screenly-labs/signage-kit": "github:Screenly-Labs/signage-kit#2026.10.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
+    "@biomejs/biome": "^2.6.9",
     "@csstools/postcss-cascade-layers": "^6.0.2",
     "@tailwindcss/cli": "^4.3.5",
     "@types/bun": "^1.4.5",
